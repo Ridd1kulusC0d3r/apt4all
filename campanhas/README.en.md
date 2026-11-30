@@ -56,3 +56,7 @@ python3 -m unittest discover -s testes -p 'test_campanhas.py' -v
 ```
 
 The weekly workflow rebuilds the reviewed selection without automatically importing campaigns. Invalid actor links and missing technique IDs fail the build. Execution dates never refresh editorial review dates.
+
+## Complementary regional research
+
+The [Brazil–LATAM module](../inteligencia/latam/README.en.md) expands the agenda to 19 cases with sources, hypotheses and limitations. This editorial portfolio does not automatically add campaigns to the JSON or change Atlas relationships.

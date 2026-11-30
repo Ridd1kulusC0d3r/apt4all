@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>APT4ALL · Inovação: tornar os julgamentos auditáveis</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/tema.css">
+<script src="../assets/tema.js"></script>
+<style>
+.grade{max-width:1180px;margin:0 auto;padding:0 20px 70px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px}
+nav.lado{position:sticky;top:16px;align-self:start;padding-top:36px;max-height:calc(100vh - 32px);overflow:auto;font-size:14px}
+nav.lado b{display:block;font:600 11px var(--mono);letter-spacing:.14em;color:var(--ink-3);text-transform:uppercase;margin:18px 0 6px}
+nav.lado a{display:block;padding:4px 10px;border-left:2px solid var(--rule);color:var(--ink-2);text-decoration:none}
+nav.lado a:hover{color:var(--signal)}
+nav.lado a[aria-current]{border-left-color:var(--signal);color:var(--ink);font-weight:600}
+nav.lado .sum a{font-size:13px;color:var(--ink-3);padding-left:18px;font-weight:400}
+main.texto{min-width:0;padding-top:36px;max-width:820px}
+main.texto h1{font-size:clamp(30px,4.6vw,46px);margin:8px 0 18px}
+main.texto h2{margin:44px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+main.texto h3{font:700 19px var(--serif);margin:28px 0 8px}
+main.texto h4{font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--signal);margin:22px 0 6px}
+main.texto p,main.texto li{max-width:72ch}
+main.texto strong{color:var(--ink)}
+p.trocar{font:600 12px var(--mono);letter-spacing:.06em;margin:0 0 18px}
+li.cx{list-style:none;margin-left:-22px}
+li.cx input{accent-color:var(--signal);width:16px;height:16px;vertical-align:-2px;margin-right:6px}
+hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
+.origem{font:12px var(--mono);color:var(--ink-3);margin-top:40px;padding-top:14px;border-top:1px solid var(--rule)}
+.selo{font:600 11px var(--mono);letter-spacing:.14em;color:var(--signal);text-transform:uppercase}
+.mast{margin-bottom:0}
+@media (max-width:900px){.grade{grid-template-columns:minmax(0,1fr);gap:0}nav.lado{position:static;max-height:none;padding-top:16px;border-bottom:1px solid var(--rule);padding-bottom:12px}nav.lado .sum{display:none}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="mast-bar">
+    <a class="brand" href="../index.html"><svg width="26" height="26" viewBox="0 0 34 34" aria-hidden="true"><polygon points="17,3 29,10 29,24 17,31 5,24 5,10" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="17" r="2.8" fill="var(--signal)"/></svg>APT4ALL <small>textos</small></a>
+    <div class="tools"><button data-tema type="button" data-pt="Tema" data-en="Theme" aria-label="Tema claro/escuro · Light/dark">Tema</button></div>
+  </div>
+  <nav class="nav" aria-label="Seções"><a href="../atlas/index.html" data-pt="Atlas" data-en="Atlas">Atlas</a><a href="../feed/index.html" data-pt="Feed" data-en="Feed">Feed</a><a href="../campanhas/index.html" data-pt="Campanhas" data-en="Campaigns">Campanhas</a><a href="../recursos/index.html" data-pt="Recursos" data-en="Resources">Recursos</a><a href="../ler/trilha.html" data-pt="Trilha" data-en="Path">Trilha</a><a href="../manual/index.html" data-pt="Manual" data-en="Manual">Manual</a><a href="../ler/index.html" data-pt="Textos" data-en="Texts" aria-current="page">Textos</a></nav>
+</div></header>
+<script>document.addEventListener("DOMContentLoaded",function(){TEMA_LANG("pt")})</script>
+<div class="grade">
+<nav class="lado" aria-label="Textos"><b>Começar</b><a href="comece-aqui.html">Comece aqui</a><a href="start-here.html">Start here</a><b>Estudar</b><a href="trilha.html">Trilha (9 módulos)</a><a href="trilha-en.html">Learning path</a><a href="campanhas-cybermonitor.html">Campanhas: guia e critérios</a><a href="campaigns-cybermonitor.html">Campaigns: guide and criteria</a><b>Inteligência</b><a href="latam.html">Brasil–LATAM: pesquisa</a><a href="latam-en.html">Brazil–LATAM: research</a><a href="latam-inovacao.html" aria-current="page">LATAM: propostas de inovação</a><div class="sum"><a href="#seis-capacidades-propostas">Seis capacidades propostas</a><a href="#primeiro-incremento-ino-06">Primeiro incremento: INO-06</a><a href="#contrato-mínimo-de-dados-proposto">Contrato mínimo de dados proposto</a><a href="#critérios-de-teste-do-protótipo">Critérios de teste do protótipo</a><a href="#sequência-de-implementação">Sequência de implementação</a><a href="#medir-utilidade">Medir utilidade</a></div><a href="latam-innovation.html">LATAM: innovation proposals</a><b>Modelos</b><a href="modelo-ficha-relatorio.html">Modelo: ficha de relatório</a><a href="modelo-matriz-ach.html">Modelo: matriz ACH</a><a href="modelo-cobertura.html">Modelo: tabela de cobertura</a><a href="modelo-registro-triagem.html">Modelo: registro de triagem</a><a href="modelo-dossie-ator.html">Modelo: dossiê de ator</a><b>TCE</b><a href="tce.html">Ponte com o TCE</a><a href="tce-en.html">TCE bridge</a><a href="analise-tce.html">Análise do TCE</a><a href="tce-analysis.html">TCE analysis</a><b>Sobre</b><a href="fontes.html">Fontes e licenças</a><a href="sources.html">Sources and licenses</a><a href="contribuir.html">Como contribuir</a><a href="contributing.html">How to contribute</a><a href="resumo-da-base.html">Resumo da base</a></nav>
+<main class="texto">
+<h1 id="inovação-tornar-os-julgamentos-auditáveis">Inovação: tornar os julgamentos auditáveis</h1>
+<p><a href="latam-innovation.html">English</a> · <a href="latam.html">Guia LATAM</a></p>
+<p><strong>Proposta de produto · 29/11/2026 · Nenhuma funcionalidade abaixo é apresentada como implantada.</strong></p>
+<p>O próximo salto do APT4ALL é mostrar quais evidências sustentam uma conclusão, onde ela é frágil e qual coleta pode mudar uma decisão. Este roteiro complementa o catálogo e o cálculo existente de similaridade entre perfis; similaridade não equivale a probabilidade de identidade ou autoria.</p>
+<h2 id="seis-capacidades-propostas">Seis capacidades propostas</h2>
+<div class="tabela"><table><thead><tr><th>ID</th><th>Capacidade</th><th>Decisão apoiada</th><th>Critério de aceitação</th></tr></thead><tbody><tr><td>INO-01</td><td>Mapa de lacunas</td><td>Onde pesquisar e onde falta visibilidade?</td><td>Cada recorte de país mostra evidências, período, cobertura e desconhecidos; ausência de relatos nunca recebe rótulo de segurança</td></tr><tr><td>INO-02</td><td>Grafo de dependências da evidência</td><td>Que conclusões dependem de uma única observação?</td><td>Uma fonte pode ser desativada; o sistema mostra afirmações afetadas e relatos derivados; republicações compartilham a origem</td></tr><tr><td>INO-03</td><td>Próxima coleta discriminante</td><td>Qual informação separa hipóteses concorrentes?</td><td>Cada tarefa declara hipóteses diferenciadas, resultado esperado, impacto na decisão, custo e viabilidade; revisão humana e justificativa são obrigatórias</td></tr><tr><td>INO-04</td><td>Dependências do negócio</td><td>Que caminho permite impacto e onde falta controle?</td><td>Comportamento documentado é ligado a dependência, possível impacto e telemetria ausente; cenário hipotético permanece marcado; integração TCE exige contrato e testes próprios</td></tr><tr><td>INO-05</td><td>Histórico de julgamentos</td><td>O que era razoável concluir em determinada data?</td><td>Versões preservam julgamento anterior, novas evidências, motivo e consequências; a data de publicação não substitui a do evento</td></tr><tr><td>INO-06</td><td>Teste sua atribuição</td><td>A conclusão sobrevive à perda de sua principal fonte?</td><td>Um caso, três hipóteses e dependências explícitas; simulação removível, exportação da nota e retorno ao estado original; nenhuma atribuição automática</td></tr></tbody></table></div>
+<h2 id="primeiro-incremento-ino-06">Primeiro incremento: INO-06</h2>
+<p>Usar <strong>LATAM-012, Grandoreiro</strong>, como piloto documental: ele permite distinguir continuidade de família, distribuidores e operadores após intervenção. As fontes e ressalvas estão no <a href="https://github.com/Ridd1kulusC0d3r/apt4all/blob/main/inteligencia/latam/CADERNO.md#m18">capítulo 18</a>; a seleção final de proposições precisa de revisão editorial antes de virar dataset do protótipo.</p>
+<p>As hipóteses de trabalho são: H1, continuidade da mesma unidade operacional; H2, distribuidores independentes utilizando a família; H3, sucessão ou transferência parcial de capacidades. Não se pressupõe que sejam exaustivas ou mutuamente exclusivas em todos os períodos. O recorte temporal deve ser definido antes da comparação.</p>
+<p>Fluxo previsto:</p>
+<ol><li>Abrir o caso e ler pergunta, janela, destinatário e três hipóteses.</li><li>Inspecionar cada proposição, fonte, localizador e relação de dependência.</li><li>Desativar uma observação original; os relatos derivados deixam de contar como suporte independente na simulação.</li><li>Mostrar quais fundamentos foram retirados, quais permanecem e quais alternativas não foram distinguidas. “Sem suporte nesta seleção” não significa “falso”.</li><li>Sugerir coleta pública que discrimine as alternativas, com explicação do resultado que faria o analista revisar o julgamento.</li><li>Exportar uma nota com julgamento humano, fontes ativas, exclusões da simulação, limites e data; restaurar a visualização sem modificar o registro original.</li></ol>
+<h2 id="contrato-mínimo-de-dados-proposto">Contrato mínimo de dados proposto</h2>
+<div class="tabela"><table><thead><tr><th>Entidade</th><th>Campos essenciais</th><th>Restrição</th></tr></thead><tbody><tr><td>Caso</td><td>ID, pergunta, destinatário, janela, decisão</td><td>Não criar relação de alias apenas pelo nome</td></tr><tr><td>Fonte</td><td>ID, URL, publicador, publicação, revisão, acesso</td><td>Data desconhecida é nula, nunca a data de execução</td></tr><tr><td>Observação</td><td>ID, fonte, localizador, período, origem, derivações</td><td>Ciclos de dependência e referências inexistentes são erros</td></tr><tr><td>Proposição</td><td>ID, texto, escopo, observações, ressalvas</td><td>Separar observação de interpretação e atribuição do fornecedor</td></tr><tr><td>Hipótese</td><td>ID, caso, enunciado, alternativas</td><td>Registrar evidência favorável, contrária e não discriminante</td></tr><tr><td>Julgamento</td><td>ID, versão, autor/revisor, data, justificativa, substitui</td><td>Não sobrescrever versão histórica; evitar dados pessoais desnecessários</td></tr><tr><td>Coleta</td><td>ID, pergunta discriminante, fontes permitidas, custo, resultado decisivo</td><td>Sem contato com atores, credenciais ou testes em sistemas de terceiros</td></tr></tbody></table></div>
+<p>Esse contrato é uma especificação, não um schema já aceito pelo Atlas ou pelo TCE. Campos de país precisam de papel semântico: alvo, operação atribuída, idioma, infraestrutura ou jurisdição. Evidências compartilhadas devem manter o mesmo ID de origem.</p>
+<h2 id="critérios-de-teste-do-protótipo">Critérios de teste do protótipo</h2>
+<ul><li>Dois artigos que derivam da mesma pesquisa contam como uma origem; remover a origem afeta os dois.</li><li>Uma evidência independente permanece visível após a retirada de outra, sem aumento artificial da confiança.</li><li>Uma fonte contraditória continua representada e não é descartada para melhorar a aparência da conclusão.</li><li>Datas desconhecidas, IDs ausentes e ciclos produzem mensagens claras; entrada inválida não gera uma nota aparentemente válida.</li><li>Texto fornecido pelo usuário é exibido como texto; links aceitam protocolos seguros. O protótipo não busca URLs arbitrárias automaticamente.</li><li>Navegação por teclado, leitura em celular e exportação legível são verificadas antes de publicação.</li><li>Um caso sintético acompanha o caso real para testar o mecanismo sem transformar dados de exercício em inteligência factual.</li></ul>
+<h2 id="sequência-de-implementação">Sequência de implementação</h2>
+<div class="tabela"><table><thead><tr><th>Etapa</th><th>Entrega</th><th>Dependência e condição de saída</th></tr></thead><tbody><tr><td>1 · Curadoria</td><td>Proposições do piloto e bibliografia normalizada</td><td>Revisão da fonte primária e da independência; nenhum alias promovido automaticamente</td></tr><tr><td>2 · Dados</td><td>Schema versionado, validador e caso sintético</td><td>Datas, tipos, referências e ciclos testados; só biblioteca padrão no backend Python</td></tr><tr><td>3 · Protótipo</td><td>Leitura estática e simulação de remoção</td><td>Todos os critérios funcionais acima passam; avaliação humana da nota</td></tr><tr><td>4 · Integração</td><td>Entrada no site e ligação editorial ao Atlas</td><td>PT/EN, acessibilidade, links e isolamento da base gerada verificados</td></tr><tr><td>5 · Expansão</td><td>INO-01 a INO-05 por necessidade comprovada</td><td>Cada capacidade tem caso de uso e medida de utilidade, antes de aumentar a carteira</td></tr></tbody></table></div>
+<h2 id="medir-utilidade">Medir utilidade</h2>
+<p>Medir a proporção de julgamentos com evidência rastreável, dependências descobertas, hipóteses efetivamente diferenciadas, tempo para corrigir uma conclusão e decisões defensivas alteradas. Volume de nomes, links e mapas não substitui essas medidas.</p>
+<p>Não inventar percentuais de confiança nem converter a pontuação de similaridade do Atlas em probabilidade de autoria. O sistema organiza razões para um julgamento revisável; a responsabilidade analítica permanece humana.</p>
+<p class="origem">Gerado de <a href="https://github.com/Ridd1kulusC0d3r/apt4all/blob/main/inteligencia/latam/INOVACAO.md">inteligencia/latam/INOVACAO.md</a> · código MIT · texto CC BY 4.0</p>
+</main>
+</div>
+<script>
+// caixas de seleção da trilha e do Comece aqui ficam lembradas neste navegador
+(function(){var k="apt4all-cx-latam-inovacao";var cx=[].slice.call(document.querySelectorAll("li.cx input"));var s={};
+try{s=JSON.parse(localStorage.getItem(k)||"{}")}catch(e){}
+cx.forEach(function(c,i){if(s[i])c.checked=true;c.addEventListener("change",function(){s[i]=c.checked;try{localStorage.setItem(k,JSON.stringify(s))}catch(e){}})})})();
+</script>
+</body>
+</html>

@@ -140,3 +140,7 @@ apt4all/
 - Código sob [MIT](LICENSE); textos sob [CC BY 4.0](LICENSE-CONTEUDO.md); dados de terceiros com a licença de origem
 
 <div align="center"><sub>® MITRE ATT&CK é marca registrada da The MITRE Corporation. O APT4ALL não tem relação com a MITRE nem com os fornecedores citados.</sub></div>
+
+## Inteligência Brasil–LATAM
+
+[Guia da pesquisa](inteligencia/latam/README.md): 19 casos investigativos, caderno documental com 24 capítulos principais e fontes com ressalvas. [Seis propostas de inovação](inteligencia/latam/INOVACAO.md) detalham grafo de evidências, lacunas de cobertura e teste de atribuição; são propostas, não funcionalidades implantadas.

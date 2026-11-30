@@ -66,3 +66,7 @@ python3 -m unittest discover -s testes -p 'test_campanhas.py' -v
 ```
 
 O workflow semanal recompila a seleção já revisada; não importa automaticamente novas campanhas. O gerador falha se o vínculo ao Atlas ou os IDs de técnicas deixarem de existir, evitando uma associação silenciosa após mudanças na base. Não usa a data de execução para renovar a data editorial.
+
+## Pesquisa regional complementar
+
+O [núcleo Brasil–LATAM](../inteligencia/latam/README.md) amplia a agenda para 19 casos e preserva fontes, hipóteses e limites. Essa carteira editorial não acrescenta automaticamente campanhas ao JSON nem altera vínculos do Atlas.

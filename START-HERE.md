@@ -52,3 +52,7 @@ Finished? Pick **one** of these for tomorrow:
 | Linux | `iniciar-linux.sh` |
 
 Needs Python 3.9 or newer. Stuck? The [illustrated manual](docs/manual/index.html) has a **Trouble?** section.
+
+## Investigate Brazil and Latin America
+
+Open the [Brazil–LATAM guide](inteligencia/latam/README.en.md), choose one of 19 questions and record what would change your judgment. See the [innovation roadmap](inteligencia/latam/INNOVATION.en.md) for proposed next increments.
