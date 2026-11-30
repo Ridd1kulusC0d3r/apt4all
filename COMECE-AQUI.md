@@ -52,3 +52,7 @@ Terminou? Escolha **um** destes para amanhã:
 | Linux | `iniciar-linux.sh` |
 
 Precisa de Python 3.9 ou mais novo. Travou? O [manual ilustrado](docs/manual/index.html) tem a seção **Deu problema?**.
+
+## Investigar Brasil e América Latina
+
+Abra o [guia Brasil–LATAM](inteligencia/latam/README.md), escolha uma das 19 perguntas e registre o que faria você mudar de julgamento. Consulte o [roteiro de inovação](inteligencia/latam/INOVACAO.md) para os próximos incrementos propostos.

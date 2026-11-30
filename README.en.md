@@ -140,3 +140,7 @@ Folder and tool names are in Portuguese (the project's home language); every pag
 - Code under [MIT](LICENSE); texts under [CC BY 4.0](LICENSE-CONTEUDO.md); third-party data under its original license
 
 <div align="center"><sub>® MITRE ATT&CK is a registered trademark of The MITRE Corporation. APT4ALL is not affiliated with MITRE or with any vendor cited.</sub></div>
+
+## Brazil–LATAM intelligence
+
+[Research guide](inteligencia/latam/README.en.md): 19 investigation cases, a Portuguese research notebook with 24 main chapters and sources with caveats. [Six innovation proposals](inteligencia/latam/INNOVATION.en.md) cover evidence dependencies, coverage gaps and attribution stress testing; these are proposals, not deployed features.
